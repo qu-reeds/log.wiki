@@ -9,11 +9,28 @@
 - [ ] kording17 ⠶ [the-roles-of-ml-in-biomed-sci](https://www.nae.edu/Publications/Bridge/176887/176976.aspx)
 - [ ] szablowski18 ⠶ [acoustically-targeted-chemogenetics](https://doi.org/10.1101/241406)
 - [ ] gaudelli17 ⠶ [programmable-base-editing-of-at-to-gc](https://doi.org/10.1038/nature24644)
+- [ ] li18 ⠶ [integr-native-ms-proteomics-connects-seq-struct-func-macromol-complexes](https://doi.org/10.1038/nchem.2908)
 
 ## 02
 
 - [ ] bunnik18 ⠶ [changes-genome-org-parasite-sp-gene-families-plasmodium-transmission](https://doi.org/10.1101/242123)
 - [ ] peplow17 ⠶ [next-big-hit-in-molecule-hollywood](https://doi.org/10.1038/544408a)
+- [ ] zhou17 ⠶ [dl-reveals-inter-protein-residue-residue-contacts](https://doi.org/10.1101/240754)
+- [ ] ma17 ⠶ [deepgs-pred-pheno-from-geno-using-dl](https://doi.org/10.1101/241414)
+- [ ] decoster17 ⠶ [nanopack-viz-proc-long-read-seq-data](https://doi.org/10.1101/237180)
+- [ ] kim17 ⠶ [ribocomputing](https://doi.org/10.1021/acs.biochem.7b01072)
+- [ ] oesper17 ⠶ [simultaneous-rearrangements-in-cancer-genomes](https://doi.org/10.1093/bioinformatics/btx745)
+- [ ] vvedenskaya17 ⠶ [capzyme-seq](https://doi.org/10.1101/239426)
+- [ ] wang17 ⠶ [ctpcr](https://doi.org/10.1101/236588)
+- [ ] ngo16 ⠶ [finding-de-novo-medna-motifs](https://doi.org/10.1101/043810)
+- [ ] xu18 ⠶ [dna-seq-recog-of-human-cxxc-and-struct-det](https://doi.org/10.1016/j.str.2017.11.022)
+- [ ] tien18 ⠶ [order-within-diso-struct](https://doi.org/10.1016/j.str.2017.12.007)
+- [ ] patange18 ⠶ [single-cell-sys-bio](https://doi.org/10.1016/j.coisb.2017.11.011)
+- [ ] lunt17 ⠶ [metabolism-cornerstone-cancer-init-prog-response](https://doi.org/10.1016/j.coisb.2017.12.006)
+- [ ] camara17 ⠶ [methods-challenges-scrna-seq-data](https://doi.org/10.1016/j.coisb.2017.12.007)
+- [ ] moon17 ⠶ [manifold-learning-methods-scrna-seq](https://doi.org/10.1016/j.coisb.2017.12.008)
+- [ ] jepsen18 ⠶ [dev-genet-enc-fret-fluo-rna-aptamers](https://doi.org/10.1038/s41467-017-02435-x)
+- [ ] oyas17 ⠶ [genome-scale-metab-nets-time-space](https://doi.org/10.1016/j.coisb.2017.12.003)
 
 ## 03
 
