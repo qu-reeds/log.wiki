@@ -1,14 +1,17 @@
+## 03
+
+- [ ] frattini18 ⠶ [metabolic-func-fgfr3-tacc3-fusions-cancer](https://doi.org/10.1038/nature25171)
+- [ ] yordanova18 ⠶ [amd1-mrna-ribo-stalling-molec-memory](https://doi.org/10.1038/nature25174)
+- [ ] yutin17 ⠶ [discovery-bacteriophage-gut-viruses](https://doi.org/10.1038/s41564-017-0053-y)
+- [ ] stolz17 ⠶ [pathways-dna-unlinking-stepwise-simplification](https://doi.org/10.1038/s41598-017-12172-2)
+
 ## 04
 
 - [ ] pennisi18 ⠶ [untangling-spider-biology](https://doi.org/10.1126/science.358.6361.288)
-- [ ] yordanova18 ⠶ [amd1-mrna-ribo-stalling-molec-memory](https://doi.org/10.1038/nature25174)
 - [ ] ramachandran17 ⠶ [txn-remodeling-asymm-unwrapped-nucleosomal-intermed](https://doi.org/10.1016/j.molcel.2017.11.015)
 - [ ] serra-cardona17 ⠶ [replication-coupled-nucleosome-assembly](https://doi.org/10.1016/j.tibs.2017.12.003)
 - [ ] gaudelli17 ⠶ [programmable-base-editing-of-at-to-gc](https://doi.org/10.1038/nature24644)
 - [ ] henikoff16 ⠶ [epigenetics-cellular-memory-gene-reg](https://doi.org/10.1016/j.cub.2016.06.011)
-- [ ] yutin17 ⠶ [discovery-bacteriophage-gut-viruses](https://doi.org/10.1038/s41564-017-0053-y)
-- [ ] stolz17 ⠶ [pathways-dna-unlinking-stepwise-simplification](https://doi.org/10.1038/s41598-017-12172-2)
-- [ ] frattini18 ⠶ [metabolic-func-fgfr3-tacc3-fusions-cancer](https://doi.org/10.1038/nature25171)
 - [ ] bunnik18 ⠶ [changes-genome-org-parasite-sp-gene-families-plasmodium-transmission](https://doi.org/10.1101/242123)
 - [ ] nowell17 ⠶ [comp-genomics-bdelloid-rotifers](https://doi.org/10.1101/226720)
 - [ ] kording17 ⠶ [the-roles-of-ml-in-biomed-sci](https://www.nae.edu/Publications/Bridge/176887/176976.aspx)
