@@ -66,3 +66,7 @@
 - [ ] hauser17 ⠶ [pharmacogenomics-of-gpcr-drug-targets](https://doi.org/10.1016/j.cell.2017.11.033)
 - [ ] lefkowitz17 ⠶ [a-serendipitous-scientist](https://doi.org/10.1146/annurev-pharmtox-010617-053149)
 - [ ] fowler18 ⠶ [robust-pred-resistance-trimethoprim-staph-aureus](https://doi.org/10.1016/j.chembiol.2017.12.009)
+
+## 05
+
+- `TODO` ⠶ https://academic.oup.com/nar/issue
