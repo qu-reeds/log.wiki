@@ -1,3 +1,20 @@
+## 01
+
+- [ ] ledford17 ⠶ [gene-editing-staves-off-deafness-mice](https://doi.org/10.1038/d41586-017-08722-3)
+- [ ] urnov17 ⠶ [ode-to-gene-edits-prevent-deafness](https://doi.org/10.1038/d41586-017-08645-z)
+- [ ] dunlap17 ⠶ [just-so-stories-origin-myths-phos-struct-diso-circadian-proteins](https://doi.org/10.1016/j.molcel.2017.11.028)
+- [ ] ramachandran17 ⠶ [txn-remodeling-asymm-unwrapped-nucleosomal-intermed](https://doi.org/10.1016/j.molcel.2017.11.015)
+- [ ] serra-cardona17 ⠶ [replication-coupled-nucleosome-assembly](https://doi.org/10.1016/j.tibs.2017.12.003)
+- [ ] henikoff16 ⠶ [epigenetics-cellular-memory-gene-reg](https://doi.org/10.1016/j.cub.2016.06.011)
+- [ ] kording17 ⠶ [the-roles-of-ml-in-biomed-sci](https://www.nae.edu/Publications/Bridge/176887/176976.aspx)
+- [ ] szablowski18 ⠶ [acoustically-targeted-chemogenetics](https://doi.org/10.1101/241406)
+- [ ] gaudelli17 ⠶ [programmable-base-editing-of-at-to-gc](https://doi.org/10.1038/nature24644)
+
+## 02
+
+- [ ] bunnik18 ⠶ [changes-genome-org-parasite-sp-gene-families-plasmodium-transmission](https://doi.org/10.1101/242123)
+- [ ] peplow17 ⠶ [next-big-hit-in-molecule-hollywood](https://doi.org/10.1038/544408a)
+
 ## 03
 
 - [ ] frattini18 ⠶ [metabolic-func-fgfr3-tacc3-fusions-cancer](https://doi.org/10.1038/nature25171)
@@ -8,13 +25,7 @@
 ## 04
 
 - [ ] pennisi18 ⠶ [untangling-spider-biology](https://doi.org/10.1126/science.358.6361.288)
-- [ ] ramachandran17 ⠶ [txn-remodeling-asymm-unwrapped-nucleosomal-intermed](https://doi.org/10.1016/j.molcel.2017.11.015)
-- [ ] serra-cardona17 ⠶ [replication-coupled-nucleosome-assembly](https://doi.org/10.1016/j.tibs.2017.12.003)
-- [ ] gaudelli17 ⠶ [programmable-base-editing-of-at-to-gc](https://doi.org/10.1038/nature24644)
-- [ ] henikoff16 ⠶ [epigenetics-cellular-memory-gene-reg](https://doi.org/10.1016/j.cub.2016.06.011)
-- [ ] bunnik18 ⠶ [changes-genome-org-parasite-sp-gene-families-plasmodium-transmission](https://doi.org/10.1101/242123)
 - [ ] nowell17 ⠶ [comp-genomics-bdelloid-rotifers](https://doi.org/10.1101/226720)
-- [ ] kording17 ⠶ [the-roles-of-ml-in-biomed-sci](https://www.nae.edu/Publications/Bridge/176887/176976.aspx)
 - [ ] schrom17 ⠶ [immune-sig-nets-robustness-constrained-evol](https://doi.org/10.1093/molbev/msx321)
 - [ ] stojic17 ⠶ [specificity-of-rnai-lna-crispri-lof-txn-analysis](https://doi.org/10.1101/234930)
 - [ ] ching17 ⠶ [opportunities-obstacles-dl-bio-med](https://doi.org/10.1101/142760)
