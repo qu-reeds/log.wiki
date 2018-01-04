@@ -10,6 +10,7 @@
 - [ ] szablowski18 ⠶ [acoustically-targeted-chemogenetics](https://doi.org/10.1101/241406)
 - [ ] gaudelli17 ⠶ [programmable-base-editing-of-at-to-gc](https://doi.org/10.1038/nature24644)
 - [ ] li18 ⠶ [integr-native-ms-proteomics-connects-seq-struct-func-macromol-complexes](https://doi.org/10.1038/nchem.2908)
+- 10.1021/acscentsci.7b00512
 
 ## 02
 
