@@ -59,4 +59,10 @@
 - [ ] park18 ⠶ [expanding-landscape-of-alt-splicing-var-in-human-pop](https://doi.org/10.1016/j.ajhg.2017.11.002)
 - [ ] joosten18 ⠶ [tudor-veneno-ping-pong-ampli-complex-viral-pirna-aedes](https://doi.org/10.1101/242305)
 - [ ] plesa18 ⠶ [multiplexed-gene-synth-emulsions-expl-protein-func-landscapes](https://doi.org/10.1126/science.aao5167)
-- https://doi.org/10.1101/242446
+- [ ] zhou18 ⠶ [cryo-em-struct-early-precursor-large-ribo-subunit](https://doi.org/10.1101/242446)
+- [ ] bell18 ⠶ [bell18_oblig-facil-allelic-var-dna-methylome-disease-assoc-loci](https://doi.org/)
+- [ ] miao18 ⠶ [genomic-correlates-immune-ccrcc](https://doi.org/10.1126/science.aan5951)
+- [ ] pan18 ⠶ [major-chromatin-reg-resistance-tumor-t-cell-killing](https://doi.org/10.1126/science.aao1710)
+- [ ] hauser17 ⠶ [pharmacogenomics-of-gpcr-drug-targets](https://doi.org/10.1016/j.cell.2017.11.033)
+- [ ] lefkowitz17 ⠶ [a-serendipitous-scientist](https://doi.org/10.1146/annurev-pharmtox-010617-053149)
+- [ ] fowler18 ⠶ [robust-pred-resistance-trimethoprim-staph-aureus](https://doi.org/10.1016/j.chembiol.2017.12.009)
