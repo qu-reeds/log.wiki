@@ -29,5 +29,9 @@
 - [ ] schrom17 ⠶ [immune-sig-nets-robustness-constrained-evol](https://doi.org/10.1093/molbev/msx321)
 - [ ] stojic17 ⠶ [specificity-of-rnai-lna-crispri-lof-txn-analysis](https://doi.org/10.1101/234930)
 - [ ] ching17 ⠶ [opportunities-obstacles-dl-bio-med](https://doi.org/10.1101/142760)
-- 10.1021/acscentsci.7b00405
-- https://doi.org/10.1093/bioinformatics/btx760
+- [ ] matlock18 ⠶ [learning-local-variable-model-of-aromatic-conjug-sys](https://doi.org/10.1021/acscentsci.7b00405)
+- [ ] probst17 ⠶ [fun-framework-interactive-viz-large-high-dim-data](https://doi.org/10.1093/bioinformatics/btx760)
+- [ ] zhang17 ⠶ [viz-dynamics-cell-sig-phase-sep-kinase-reporter](https://doi.org/10.1016/j.molcel.2017.12.008)
+- [ ] shahid18 ⠶ [mirnas-from-parasitic-plant-target-host-mrnas](https://doi.org/10.1038/nature25027)
+- [ ] sole18 ⠶ [ultrasound-tracks-gut-microbes](https://doi.org/10.1038/d41586-017-08911-0)
+- [ ] bliven17 ⠶ [auto-eval-quat-struct-protein-xtals](https://doi.org/10.1101/224717)
