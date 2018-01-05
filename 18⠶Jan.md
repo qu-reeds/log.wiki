@@ -67,7 +67,19 @@
 - [ ] hauser17 ⠶ [pharmacogenomics-of-gpcr-drug-targets](https://doi.org/10.1016/j.cell.2017.11.033)
 - [ ] lefkowitz17 ⠶ [a-serendipitous-scientist](https://doi.org/10.1146/annurev-pharmtox-010617-053149)
 - [ ] fowler18 ⠶ [robust-pred-resistance-trimethoprim-staph-aureus](https://doi.org/10.1016/j.chembiol.2017.12.009)
+- [ ] obrien17 ⠶ [cam-fishing-diso-bait-triggers-cyaa-catalysis](https://doi.org/10.1371/journal.pbio.2004486)
+- [ ] morris17 ⠶ [pervasive-within-single-mito-nt-var-heteroplasmy](https://doi.org/10.1016/j.celrep.2017.11.031)
+- [ ] horvathova17 ⠶ [dynamics-of-mrna-turnover-single-mol-imaging-single-cell](https://doi.org/10.1016/j.molcel.2017.09.030)
+- [ ] hillen17 ⠶ [structural-basis-mito-txn-initiation](https://doi.org/10.1016/j.cell.2017.10.036)
+- [ ] butterfield17 ⠶ [...](https://doi.org/10.1038/nature25157)
+- [ ] adivarahan17 ⠶ [...](https://doi.org/10.1101/237008)
+- [ ] lowe17 ⠶ [...](https://doi.org/10.1101/191593)
+- [ ] harmon17 ⠶ [...](https://doi.org/10.7554/eLife.30294)
+- [ ] franzmann18 ⠶ [...](https://doi.org/10.1126/science.aao5654)
+- [ ] stoeckius17 ⠶ [...](https://doi.org/10.1101/237693)
+- [ ] ruiz-velasco17 ⠶ [...](https://doi.org/10.1016/j.cels.2017.10.018)
 
 ## 05
 
 - `TODO` ⠶ https://academic.oup.com/nar/issue
+- `TODO` ⠶ http://vanvalen.caltech.edu/publications/
