@@ -1,7 +1,7 @@
 ## 01
 
 - [x] ledford17 ⠶ [gene-editing-staves-off-deafness-mice](https://doi.org/10.1038/d41586-017-08722-3)
-- [ ] gao17 ⠶ [treatment-autosom-dom-hearing-loss-genome-ed-agents](https://doi.org/10.1038/nature25164)
+- [x] gao17 ⠶ [treatment-autosom-dom-hearing-loss-genome-ed-agents](https://doi.org/10.1038/nature25164)
 - [ ] urnov17 ⠶ [ode-to-gene-edits-prevent-deafness](https://doi.org/10.1038/d41586-017-08645-z)
 - [x] dunlap17 ⠶ [just-so-stories-origin-myths-phos-struct-diso-circadian-proteins](https://doi.org/10.1016/j.molcel.2017.11.028)
 - [ ] ramachandran17 ⠶ [txn-remodeling-asymm-unwrapped-nucleosomal-intermed](https://doi.org/10.1016/j.molcel.2017.11.015)
