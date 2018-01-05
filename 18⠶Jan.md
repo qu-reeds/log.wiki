@@ -1,13 +1,13 @@
 ## 01
 
-- [ ] ledford17 ⠶ [gene-editing-staves-off-deafness-mice](https://doi.org/10.1038/d41586-017-08722-3)
+- [x] ledford17 ⠶ [gene-editing-staves-off-deafness-mice](https://doi.org/10.1038/d41586-017-08722-3)
 - [ ] gao17 ⠶ [treatment-autosom-dom-hearing-loss-genome-ed-agents](https://doi.org/10.1038/nature25164)
 - [ ] urnov17 ⠶ [ode-to-gene-edits-prevent-deafness](https://doi.org/10.1038/d41586-017-08645-z)
-- [ ] dunlap17 ⠶ [just-so-stories-origin-myths-phos-struct-diso-circadian-proteins](https://doi.org/10.1016/j.molcel.2017.11.028)
+- [x] dunlap17 ⠶ [just-so-stories-origin-myths-phos-struct-diso-circadian-proteins](https://doi.org/10.1016/j.molcel.2017.11.028)
 - [ ] ramachandran17 ⠶ [txn-remodeling-asymm-unwrapped-nucleosomal-intermed](https://doi.org/10.1016/j.molcel.2017.11.015)
 - [ ] serra-cardona17 ⠶ [replication-coupled-nucleosome-assembly](https://doi.org/10.1016/j.tibs.2017.12.003)
 - [ ] henikoff16 ⠶ [epigenetics-cellular-memory-gene-reg](https://doi.org/10.1016/j.cub.2016.06.011)
-- [ ] kording17 ⠶ [the-roles-of-ml-in-biomed-sci](https://www.nae.edu/Publications/Bridge/176887/176976.aspx)
+- [!] kording17 ⠶ [the-roles-of-ml-in-biomed-sci](https://www.nae.edu/Publications/Bridge/176887/176976.aspx)
 - [ ] szablowski18 ⠶ [acoustically-targeted-chemogenetics](https://doi.org/10.1101/241406)
 - [ ] gaudelli17 ⠶ [programmable-base-editing-of-at-to-gc](https://doi.org/10.1038/nature24644)
 - [ ] li18 ⠶ [integr-native-ms-proteomics-connects-seq-struct-func-macromol-complexes](https://doi.org/10.1038/nchem.2908)
