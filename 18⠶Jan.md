@@ -77,7 +77,7 @@
 - [ ] lowe17 ⠶ [pyfolding](https://doi.org/10.1101/191593)
 - [ ] harmon17 ⠶ [idp-linkers-phase-sep-gelation](https://doi.org/10.7554/eLife.30294)
 - [ ] franzmann18 ⠶ [phase-sep-yeast-prion-cell-fitness](https://doi.org/10.1126/science.aao5654)
-- [ ] stoeckius17 ⠶ [cell-hashing-barcoded-abs-sc-genomics](https://doi.org/10.1101/237693)
+- [x] stoeckius17 ⠶ [cell-hashing-barcoded-abs-sc-genomics](https://doi.org/10.1101/237693)
 - [ ] ruiz-velasco17 ⠶ [ctcf-med-chr-loops-reg-as](https://doi.org/10.1016/j.cels.2017.10.018)
 
 ## 05
