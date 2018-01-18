@@ -89,18 +89,24 @@
 
 ## 08
 
-- [ ] rocklin17 ... [...](https://doi.org/10.1126/science.aan0693)
+- [ ] rocklin17 ⠶ [...](https://doi.org/10.1126/science.aan0693)
 
 ## 11
 
-- [ ] pzi17 ... [...](https://doi.org/10.7554/eLife.32537)
-- [ ] ?15 ... [...](https://doi.org/10.1021/jacs.5b02074)
-- [ ] edman? ... [...](http://onlinelibrary.wiley.com/doi/10.1111/j.1432-1033.1967.tb00047.x/abstract)
+- [ ] pzi17 ⠶ [...](https://doi.org/10.7554/eLife.32537)
+- [ ] ?15 ⠶ [...](https://doi.org/10.1021/jacs.5b02074)
+- [ ] edman? ⠶ [...](http://onlinelibrary.wiley.com/doi/10.1111/j.1432-1033.1967.tb00047.x/abstract)
 
 ## 12
 
-- [ ] ?18 ... [...](https://doi.org/10.1111/cogs.12580)
+- [ ] ?18 ⠶ [...](https://doi.org/10.1111/cogs.12580)
 
 ## 15
 
-- [ ] falk18 ... [...](https://www.biorxiv.org/content/early/2018/01/09/244038)
+- [ ] falk18 ⠶ [...](https://doi.org/10.1101/244038)
+
+## 18
+
+- [ ] hentze18 ⠶ [...](https://doi.org/10.1038/nrm.2017.130)
+- [ ] haselbach18 ⠶ [...](https://doi.org/10.1016/j.cell.2018.01.010)
+- [ ] abascal-palacios18 ⠶ [...](https://doi.org/10.1038/nature25441)
