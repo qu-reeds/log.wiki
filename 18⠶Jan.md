@@ -111,3 +111,8 @@
 - [ ] haselbach18 ⠶ [...](https://doi.org/10.1016/j.cell.2018.01.010)
 - [ ] abascal-palacios18 ⠶ [...](https://doi.org/10.1038/nature25441)
 - `TODO`: http://mailchi.mp/1cb6fe413e79/this-week-in-mathematical-oncology-112113
+
+## 19
+
+- [ ] lioy18 ⠶ [...](https://doi.org/10.1016/j.cell.2017.12.027)
+- [ ] gibcus18 ⠶ [...](https://doi.org/10.1126/science.aao6135)
