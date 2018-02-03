@@ -2,3 +2,4 @@
 
 - [ ] feng18 ⠶ [evol-couplings](https://doi.org/10.1021/acs.jpcb.7b07529)
   - via [`tw`](https://mobile.twitter.com/ShuklaGroup/status/959479432271597568)
+- [ ]guo18 ⠶ [poly-ga-proteasome](https://doi.org/10.1016/j.cell.2017.12.030)
